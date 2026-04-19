@@ -1,4 +1,5 @@
-const API_URL = "http://localhost:3000/api";
+const API_URL = "https://dtn-builty.onrender.com/api";
+
 
 /* ===============================
    SINGLE ROW INIT

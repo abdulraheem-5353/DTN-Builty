@@ -1,0 +1,635 @@
+:root {
+  --red: #cc0000;
+  --black: #111;
+  --white: #fff;
+  --border: #222;
+  --input-bg: #fff;
+  --label-red: #cc0000;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #e8e8e8;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 10px;
+}
+
+.page-title {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 14px;
+  letter-spacing: 1px;
+  font-family: "Noto Nastaliq Urdu", "Noto Naskh Arabic", serif;
+  direction: rtl;
+}
+
+.builty-wrap {
+  background: white;
+  width: 780px;
+  max-width: 100%;
+  border: 2px solid #bbb;
+  box-shadow: 0 4px 32px rgba(0, 0, 0, 0.13);
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: stretch;
+  border-bottom: 3px solid var(--black);
+  direction: ltr;
+}
+
+.header-left {
+  flex: 1.5;
+  padding: 12px 14px 10px 14px;
+  border: none;
+}
+
+.dtn-logo-row {
+  display: flex;
+  align-items: center;
+}
+
+.dtn-word {
+  display: flex;
+  gap: 3px;
+  margin-left: 20px;
+}
+
+.dtn-word span {
+  font-size: 90px;
+  font-weight: 900;
+  color: #eb0008;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  line-height: 1;
+  margin-left: 15px;
+}
+
+.dtn-logo-img {
+  height: 150px;
+  width: auto;
+  object-fit: contain;
+  margin-left: 100px;
+  background-color: white;
+}
+
+.header-tagline {
+  background: var(--black);
+  color: white;
+  text-align: center;
+  font-size: 11px;
+  width: 75%;
+  padding: 3px 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  margin-left: 45px;
+  border-radius: 50px;
+  direction: rtl;
+  font-family: "Noto Nastaliq Urdu", serif;
+}
+
+.header-right {
+  flex: 1;
+  padding: 10px 14px;
+  text-align: right;
+  direction: rtl;
+}
+
+.company-name-urdu {
+  font-family: "Noto Nastaliq Urdu", serif;
+  margin-top: 10px;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.3;
+}
+
+.owner-name {
+  font-family: "Noto Nastaliq Urdu", serif;
+  text-align: center;
+  font-size: 21px;
+  color: var(--red);
+  margin-top: 2px;
+}
+
+.contact-info {
+  font-size: 17px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--black);
+  margin-top: 5px;
+  line-height: 1.7;
+  direction: ltr;
+}
+
+/* SALE ORDER */
+.sale-order-bar {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid var(--black);
+  direction: ltr;
+  padding: 6px 12px;
+  gap: 1px;
+  background: #fafafa;
+}
+
+.sale-order-label {
+  background: var(--red);
+  color: white;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 4px 12px;
+  border-radius: 2px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.sale-order-input {
+  flex: 1;
+  border: 1.5px solid #ccc;
+  border-radius: 3px;
+  padding: 5px 10px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+  direction: ltr;
+}
+
+.sale-order-input:focus {
+  border-color: var(--red);
+}
+
+/* META FIELDS */
+.meta-row {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border-bottom: 1.5px solid #ccc;
+  direction: rtl;
+  padding: 7px 14px;
+  flex-wrap: wrap;
+}
+
+.meta-field {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex: 1;
+  min-width: 160px;
+}
+
+.meta-label {
+  font-family: "Noto Nastaliq Urdu", serif;
+  font-size: 13px;
+  color: var(--black);
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.meta-input {
+  flex: 1;
+  border: none;
+  border-bottom: 1.5px solid #aaa;
+  outline: none;
+  font-size: 13px;
+  padding: 2px 6px;
+  background: transparent;
+  text-align: right;
+  transition: border-color 0.2s;
+  direction: rtl;
+}
+
+.meta-input:focus {
+  border-bottom-color: var(--red);
+}
+
+.meta-divider {
+  width: 1.5px;
+  height: 28px;
+  background: #ddd;
+  margin: 0 10px;
+}
+
+/* SENDER/RECEIVER */
+.sender-row {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border-bottom: 2px solid var(--black);
+  direction: rtl;
+  padding: 7px 14px;
+}
+
+.sender-field {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex: 1;
+}
+
+.sender-divider {
+  width: 1.5px;
+  height: 28px;
+  background: #bbb;
+  margin: 0 12px;
+}
+
+/* MAIN TABLE AREA */
+.main-area {
+  display: flex;
+  direction: ltr;
+  border-bottom: 2px solid var(--black);
+}
+
+.left-table {
+  flex: 1.1;
+  border-right: 2px solid var(--black);
+}
+
+.left-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.left-table th {
+  border-bottom: 2px solid var(--black);
+  border-right: 1.5px solid var(--black);
+  padding: 7px 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--red);
+  text-align: center;
+  background: #fafafa;
+}
+
+.left-table th:last-child {
+  border-right: none;
+}
+
+.left-table td {
+  border-bottom: 1px solid #e0e0e0;
+  border-right: 1.5px solid #ccc;
+  padding: 0;
+  height: 34px;
+  vertical-align: middle;
+}
+
+.left-table td:last-child {
+  border-right: none;
+}
+
+#itemsBody td {
+  text-align: center;
+  vertical-align: middle;
+  height: 350px;
+  border: none;
+}
+
+.table-input {
+  width: 100%;
+  text-align: center;
+  border: none;
+  outline: none;
+}
+
+.left-table th,
+.left-table td {
+  border: 1px solid #333;
+  padding: 8px;
+}
+
+.table-input {
+  width: 90%;
+  text-align: center;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+.left-table td input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  text-align: center;
+  font-size: 13px;
+  background: transparent;
+  padding: 2px 4px;
+}
+
+.left-table td input:focus {
+  background: #fff8f8;
+}
+
+#itemsBody tr {
+  border-bottom: 1.5px solid var(--black);
+}
+
+#itemsBody td {
+  border: 1px solid var(--black);
+}
+
+#itemsBody tr:last-child {
+  border-bottom: 2px solid var(--black);
+}
+
+/* RIGHT TABLE */
+.right-table {
+  width: 330px;
+  flex-shrink: 0;
+}
+
+.right-table table {
+  width: 100%;
+  border-collapse: collapse;
+  height: 100%;
+}
+
+.dist-header {
+  text-align: center;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--red);
+  background: #fafafa;
+  padding: 7px 4px;
+  border-bottom: 2px solid var(--black);
+}
+
+.dist-subheader th {
+  text-align: center;
+  font-weight: 700;
+  font-size: 12px;
+  color: var(--red);
+  background: #fafafa;
+  padding: 5px 4px;
+  border-bottom: 1.5px solid var(--black);
+  border-right: 1.5px solid var(--black);
+}
+
+.dist-subheader th:last-child {
+  border-right: none;
+}
+
+.dist-row td {
+  border-bottom: 1px solid #ddd;
+  border-right: 1.5px solid #ccc;
+  padding: 0;
+  height: 34px;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.dist-row td:last-child {
+  border-right: none;
+}
+
+.dist-row td.row-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--red);
+  background: #fafafa;
+  padding: 0 6px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.dist-row td.color-label {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px;
+}
+
+.dist-row td input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  text-align: center;
+  font-size: 13px;
+  background: transparent;
+  padding: 2px 4px;
+}
+
+.dist-row td input:focus {
+  background: #fff8f8;
+}
+
+.total-row td {
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--black);
+  background: #f0f0f0;
+  border-top: 2px solid var(--black);
+  border-right: 1.5px solid var(--black);
+  padding: 0 6px;
+  height: 34px;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.total-row td.row-label {
+  text-align: left;
+  color: var(--red);
+}
+
+.total-row td:last-child {
+  border-right: none;
+}
+
+.hold-distributor {
+  text-align: center;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--red);
+  background: #fff;
+  padding: 7px 4px;
+  border-top: 2px solid var(--black);
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  direction: ltr;
+  border-top: 2px solid var(--black);
+  background: #fafafa;
+}
+
+.signature-block {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.signature-line {
+  border-bottom: 1px solid black;
+  display: inline-block;
+  width: 200px;
+}
+
+.signature-line input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 16px;
+}
+
+.note-text {
+  font-family: "Noto Nastaliq Urdu", serif;
+  font-size: 12px;
+  color: var(--black);
+  direction: rtl;
+  text-align: right;
+  max-width: 420px;
+}
+
+.note-bold {
+  font-weight: 700;
+  color: var(--red);
+}
+
+/* BUTTONS */
+.btn-row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+  direction: ltr;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 30px;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.18s, transform 0.1s;
+}
+
+.btn-print {
+  background: var(--red);
+  color: white;
+}
+
+.btn-print:hover {
+  background: #aa0000;
+  transform: translateY(-1px);
+}
+
+.btn-clear {
+  background: var(--black);
+  color: white;
+}
+
+.btn-clear:hover {
+  background: #333;
+  transform: translateY(-1px);
+}
+
+.btn-save {
+  background: #1a7a1a;
+  color: white;
+}
+
+.btn-save:hover {
+  background: #155a15;
+  transform: translateY(-1px);
+}
+
+/* PRINT */
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+  .builty-wrap {
+    box-shadow: none;
+    border: 1px solid #aaa;
+    width: 100%;
+  }
+  .btn-row,
+  .page-title,
+  #searchDate,
+  .search-btn,
+  #result {
+    display: none !important;
+  }
+}
+
+/* COLORS */
+.color-green { color: #1a7a1a; }
+.color-blue  { color: #1a3fa0; }
+.color-red   { color: var(--red); }
+
+/* SEARCH */
+.voucher-card {
+  border: 1px solid #ccc;
+  padding: 14px;
+  margin-bottom: 12px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  max-width: 780px;
+}
+
+.search-btn {
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.search-btn:hover {
+  background: linear-gradient(135deg, #0056b3, #003f80);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+.search-btn:active {
+  transform: scale(0.96);
+}
+
+#searchDate {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+#searchDate:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0,123,255,0.3);
+}
+
+#searchDate::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(0.4);
+}

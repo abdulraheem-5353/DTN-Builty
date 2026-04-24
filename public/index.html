@@ -24,6 +24,7 @@
             <span>T</span>
             <span>N</span>
           </div>
+          <!--
           <img src="DTN Logo.png" class="dtn-logo-img" alt="DTN Logo">
         </div>
         <div class="header-tagline">روشن والا بائی پاس نزد نیواعوان پٹرولیم فیصل آباد</div>
@@ -42,174 +43,177 @@
       </div>
     </div>
 
-    <!-- SALE ORDER -->
-    <div class="sale-order-bar">
-      <span class="sale-order-label">Sale Order Number</span>
-      <input type="text" class="sale-order-input" id="saleOrderNo" placeholder="Enter Sale Order Number">
-    </div>
+    -->
 
-    <!-- META ROW 1 -->
-    <div class="meta-row">
-      <div class="meta-field">
-        <span class="meta-label">بلٹی نمبر</span>
-        <input type="text" class="meta-input" id="builtyNo" placeholder="">
-      </div>
-      <div class="meta-divider"></div>
-      <div class="meta-field">
-        <span class="meta-label">شناختی کارڈ نمبر</span>
-        <input type="text" class="meta-input" id="cnicNo" placeholder="">
-      </div>
-      <div class="meta-divider"></div>
-      <div class="meta-field">
-        <span class="meta-label">تاریخ</span>
-        <input type="date" class="meta-input" id="tarikh" style="direction:ltr;text-align:left;">
-      </div>
-    </div>
+          <!-- SALE ORDER -->
+          <div class="sale-order-bar">
+            <span class="sale-order-label">Sale Order Number</span>
+            <input type="text" class="sale-order-input" id="saleOrderNo" placeholder="Enter Sale Order Number">
+          </div>
 
-    <!-- META ROW 2 -->
-    <div class="meta-row">
-      <div class="meta-field">
-        <span class="meta-label">ڈرائیور موبائل نمبر</span>
-        <input type="text" class="meta-input" id="driverMobile" placeholder="">
-      </div>
-      <div class="meta-divider"></div>
-      <div class="meta-field">
-        <span class="meta-label">نام ڈرائیور</span>
-        <input type="text" class="meta-input" id="driverName" placeholder="">
-      </div>
-      <div class="meta-divider"></div>
-      <div class="meta-field">
-        <span class="meta-label">گاڑی نمبر</span>
-        <input type="text" class="meta-input" id="gaariNo" placeholder="">
-      </div>
-    </div>
+          <!-- META ROW 1 -->
+          <div class="meta-row">
+            <div class="meta-field">
+              <span class="meta-label">بلٹی نمبر</span>
+              <input type="text" class="meta-input" id="builtyNo" placeholder="">
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-field">
+              <span class="meta-label">شناختی کارڈ نمبر</span>
+              <input type="text" class="meta-input" id="cnicNo" placeholder="">
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-field">
+              <span class="meta-label">تاریخ</span>
+              <input type="date" class="meta-input" id="tarikh" style="direction:ltr;text-align:left;">
+            </div>
+          </div>
 
-    <!-- SENDER / RECEIVER -->
-    <div class="sender-row">
-      <div class="sender-field">
-        <span class="meta-label">بھیجنے والا</span>
-        <input type="text" class="meta-input" id="sender" placeholder="">
-      </div>
-      <div class="sender-divider"></div>
-      <div class="sender-field">
-        <span class="meta-label">لینے والا</span>
-        <input type="text" class="meta-input" id="receiver" placeholder="">
-      </div>
-    </div>
+          <!-- META ROW 2 -->
+          <div class="meta-row">
+            <div class="meta-field">
+              <span class="meta-label">ڈرائیور موبائل نمبر</span>
+              <input type="text" class="meta-input" id="driverMobile" placeholder="">
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-field">
+              <span class="meta-label">نام ڈرائیور</span>
+              <input type="text" class="meta-input" id="driverName" placeholder="">
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-field">
+              <span class="meta-label">گاڑی نمبر</span>
+              <input type="text" class="meta-input" id="gaariNo" placeholder="">
+            </div>
+          </div>
 
-    <!-- MAIN TABLE AREA -->
-    <div class="main-area">
+          <!-- SENDER / RECEIVER -->
+          <div class="sender-row">
+            <div class="sender-field">
+              <span class="meta-label">بھیجنے والا</span>
+              <input type="text" class="meta-input" id="sender" placeholder="">
+            </div>
+            <div class="sender-divider"></div>
+            <div class="sender-field">
+              <span class="meta-label">لینے والا</span>
+              <input type="text" class="meta-input" id="receiver" placeholder="">
+            </div>
+          </div>
 
-      <!-- LEFT: Rent, QTY, Description -->
-      <div class="left-table">
-        <table>
-          <thead>
-            <tr>
-              <th style="width:25%">Rent</th>
-              <th style="width:25%">QTY.</th>
-              <th>Description</th>
-            </tr>
-          </thead>
-          <tbody id="itemsBody">
-            <!-- Rows generated by JS -->
-          </tbody>
-        </table>
-      </div>
+          <!-- MAIN TABLE AREA -->
+          <div class="main-area">
 
-      <!-- RIGHT: Distribution Table -->
-      <div class="right-table">
-        <table>
-          <thead>
-            <tr>
-              <td colspan="4" class="dist-header">In Coming From Distribution</td>
-            </tr>
-            <tr class="dist-subheader">
-              <th style="width:40%">Pallet</th>
-              <th style="width:30%">Sheet</th>
-              <th style="width:30%">Empty</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="dist-row">
-              <td class="row-label">Plastic</td>
-              <td class="color-label color-green">Green<br><input type="text" id="plasticColor"></td>
-              <td><input type="number" id="plasticSheet"></td>
-              <td><input type="number" id="plasticEmpty"></td>
-            </tr>
-            <tr class="dist-row">
-              <td class="row-label">Wooden O.W</td>
-              <td class="color-label color-blue">Blue<br><input type="text" id="woodenOwColor"></td>
-              <td><input type="number" id="woodenOwSheet"></td>
-              <td><input type="number" id="woodenOwEmpty"></td>
-            </tr>
-            <tr class="dist-row">
-              <td class="row-label">Wooden T.W</td>
-              <td class="color-label color-red">Red<br><input type="text" id="woodenTwColor"></td>
-              <td><input type="text" id="woodenTwSheet"></td>
-              <td><input type="text" id="woodenTwEmpty"></td>
-            </tr>
-            <tr class="total-row">
-              <td class="row-label">Total</td>
-              <td><span id="palletTotal"></span></td>
-              <td><br><span id="sheetTotal"></span></td>
-              <td></td>
-            </tr>
-            <tr>
-              <td colspan="4" class="hold-distributor">Hold The Distributer</td>
-            </tr>
-            <tr class="dist-row">
-              <td colspan="4" style="height:34px;"><input type="text" id="holdDist1"></td>
-            </tr>
-            <tr class="dist-row">
-              <td colspan="4" style="height:34px;"><input type="text" id="holdDist2"></td>
-            </tr>
-            <tr class="dist-row">
-              <td colspan="4" style="height:34px;"><input type="text" id="holdDist3"></td>
-            </tr>
-            <tr class="dist-row">
-              <td colspan="4" style="height:34px;"><input type="text" id="holdDist4"></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+            <!-- LEFT: Rent, QTY, Description -->
+            <div class="left-table">
+              <table>
+                <thead>
+                  <tr>
+                    <th style="width:25%">Rent</th>
+                    <th style="width:25%">QTY.</th>
+                    <th>Description</th>
+                  </tr>
+                </thead>
+                <tbody id="itemsBody">
+                  <!-- Rows generated by JS -->
+                </tbody>
+              </table>
+            </div>
 
-    </div><!-- /main-area -->
+            <!-- RIGHT: Distribution Table -->
+            <div class="right-table">
+              <table>
+                <thead>
+                  <tr>
+                    <td colspan="4" class="dist-header">In Coming From Distribution</td>
+                  </tr>
+                  <tr class="dist-subheader">
+                    <th style="width:40%">Pallet</th>
+                    <th style="width:30%">Sheet</th>
+                    <th style="width:30%">Empty</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="dist-row">
+                    <td class="row-label">Plastic</td>
+                    <td class="color-label color-green">Green<br><input type="text" id="plasticColor"></td>
+                    <td><input type="number" id="plasticSheet"></td>
+                    <td><input type="number" id="plasticEmpty"></td>
+                  </tr>
+                  <tr class="dist-row">
+                    <td class="row-label">Wooden O.W</td>
+                    <td class="color-label color-blue">Blue<br><input type="text" id="woodenOwColor"></td>
+                    <td><input type="number" id="woodenOwSheet"></td>
+                    <td><input type="number" id="woodenOwEmpty"></td>
+                  </tr>
+                  <tr class="dist-row">
+                    <td class="row-label">Wooden T.W</td>
+                    <td class="color-label color-red">Red<br><input type="text" id="woodenTwColor"></td>
+                    <td><input type="text" id="woodenTwSheet"></td>
+                    <td><input type="text" id="woodenTwEmpty"></td>
+                  </tr>
+                  <tr class="total-row">
+                    <td class="row-label">Total</td>
+                    <td><span id="palletTotal"></span></td>
+                    <td><br><span id="sheetTotal"></span></td>
+                    <td></td>
+                  </tr>
+                  <tr>
+                    <td colspan="4" class="hold-distributor">Hold The Distributer</td>
+                  </tr>
+                  <tr class="dist-row">
+                    <td colspan="4" style="height:34px;"><input type="text" id="holdDist1"></td>
+                  </tr>
+                  <tr class="dist-row">
+                    <td colspan="4" style="height:34px;"><input type="text" id="holdDist2"></td>
+                  </tr>
+                  <tr class="dist-row">
+                    <td colspan="4" style="height:34px;"><input type="text" id="holdDist3"></td>
+                  </tr>
+                  <tr class="dist-row">
+                    <td colspan="4" style="height:34px;"><input type="text" id="holdDist4"></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
 
-    <!-- FOOTER -->
-    <div class="footer">
-      <div class="signature-block">
-        <span>Signature:</span>
-        <div class="signature-line">
-          <input type="text" id="signatureInput">
+          </div><!-- /main-area -->
+
+          <!-- FOOTER -->
+          <div class="footer">
+            <div class="signature-block">
+              <span>Signature:</span>
+              <div class="signature-line">
+                <input type="text" id="signatureInput">
+              </div>
+            </div>
+            <div class="note-text">
+              <span class="note-bold">نوٹ:</span>
+              واپسی پر بھیجی گئی ہر چیز بلٹی کے اوپر ضرور لکھیں ورنہ ہم جواب دہ نہ ہونگے۔
+            </div>
+          </div>
+
+        </div><!-- /builty-wrap -->
+
+        <!-- ACTION BUTTONS -->
+        <div class="btn-row">
+          <button class="btn btn-print" onclick="window.print()">🖨️ Print Builty</button>
+          <button class="btn btn-save" onclick="saveBuilty()">💾 Save Builty</button>
+          <button class="btn btn-clear" onclick="clearForm()">🗑️ Clear Builty</button>
         </div>
-      </div>
-      <div class="note-text">
-        <span class="note-bold">نوٹ:</span>
-        واپسی پر بھیجی گئی ہر چیز بلٹی کے اوپر ضرور لکھیں ورنہ ہم جواب دہ نہ ہونگے۔
-      </div>
-    </div>
 
-  </div><!-- /builty-wrap -->
+        <!-- SEARCH SECTION -->
+        <div style="margin:20px; display:flex; gap:10px; align-items:center; direction:ltr;">
+          <input type="date" id="searchDate">
+          <button class="search-btn" onclick="searchBuilty()">🔍 Search by Date</button>
+          <button class="search-btn" style="background:linear-gradient(135deg,#1a7a1a,#0f4f0f);"
+            onclick="loadAllBuiltys()">📋
+            All Builtys</button>
+        </div>
 
-  <!-- ACTION BUTTONS -->
-  <div class="btn-row">
-    <button class="btn btn-print" onclick="window.print()">🖨️ Print Builty</button>
-    <button class="btn btn-save" onclick="saveBuilty()">💾 Save Builty</button>
-    <button class="btn btn-clear" onclick="clearForm()">🗑️ Clear Builty</button>
-  </div>
+        <div id="result"></div>
 
-  <!-- SEARCH SECTION -->
-  <div style="margin:20px; display:flex; gap:10px; align-items:center; direction:ltr;">
-    <input type="date" id="searchDate">
-    <button class="search-btn" onclick="searchBuilty()">🔍 Search by Date</button>
-    <button class="search-btn" style="background:linear-gradient(135deg,#1a7a1a,#0f4f0f);" onclick="loadAllBuiltys()">📋
-      All Builtys</button>
-  </div>
-
-  <div id="result"></div>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-  <script src="DNT.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+        <script src="DNT.js"></script>
 
 </body>
 
